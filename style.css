@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    background:#4facfe;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    padding:50px;
+    border-radius:55px;
+    width:650px;
+    text-align:center;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+}
+
+button{
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+.weather-card{
+    margin-top:20px;
+}
+#weatherIcon{
+    width:100px;
+    height:100px;
+}
+
+body{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s ease;
+}
+#loading{
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+#errorMessage{
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+}
